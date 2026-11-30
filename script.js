@@ -1,16 +1,15 @@
 // Data Gejala dan Nilai CF Pakar dari Dataset
 const gejalaList = [
     { no: 1, kode: "KH1", nama: "Terlambat Menstruasi", cfPakar: 0.4 },
-    { no: 2, kode: "KH2", nama: "Flek ringan", cfPakar: 0.0 },
-    { no: 3, kode: "KH3", nama: "Nyeri / Bengkak pada Payudara", cfPakar: 0.4 },
-    { no: 4, kode: "KH4", nama: "Mual dan Muntah", cfPakar: 0.4 },
-    { no: 5, kode: "KH5", nama: "Mudah Lelah", cfPakar: 0.4 },
-    { no: 6, kode: "KH6", nama: "Sensitif terhadap bau", cfPakar: 0.4 },
-    { no: 7, kode: "KH7", nama: "Kram perut bagian bawah", cfPakar: 0.2 },
-    { no: 8, kode: "KH8", nama: "Perut membesar", cfPakar: 0.2 },
-    { no: 9, kode: "KH9", nama: "Sering buang air kecil", cfPakar: 0.4 },
-    { no: 10, kode: "KH10", nama: "Pusing", cfPakar: 0.4 },
-    { no: 11, kode: "KH11", nama: "Perubahan Suasana Hati", cfPakar: 0.4 }
+    { no: 2, kode: "KH2", nama: "Nyeri / Bengkak pada Payudara", cfPakar: 0.4 },
+    { no: 3, kode: "KH3", nama: "Mual dan Muntah", cfPakar: 0.4 },
+    { no: 4, kode: "KH4", nama: "Mudah Lelah", cfPakar: 0.4 },
+    { no: 5, kode: "KH5", nama: "Sensitif terhadap bau", cfPakar: 0.4 },
+    { no: 6, kode: "KH6", nama: "Kram perut bagian bawah", cfPakar: 0.2 },
+    { no: 7, kode: "KH7", nama: "Perut membesar", cfPakar: 0.2 },
+    { no: 8, kode: "KH8", nama: "Sering buang air kecil", cfPakar: 0.4 },
+    { no: 9, kode: "KH9", nama: "Pusing", cfPakar: 0.4 },
+    { no: 10, kode: "KH10", nama: "Perubahan Suasana Hati", cfPakar: 0.4 }
 ];
 
 // Opsi Skala Kepastian User
